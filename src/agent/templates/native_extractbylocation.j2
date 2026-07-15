@@ -1,0 +1,7 @@
+import processing
+
+parameters = {{ params | pyrepr }}
+parameters["OUTPUT"] = {{ output_path | pyrepr }}
+result = processing.run({{ algorithm | pyrepr }}, parameters)
+output = result.get("OUTPUT", {{ output_path | pyrepr }})
+print("GEOFABRIC_OUTPUT=" + str(output))

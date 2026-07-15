@@ -1,0 +1,37 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+
+# Secrets and local settings
+.env
+settings.json
+
+# Runtime data
+logs/
+workspace/
+output/
+data_files/
+geofabric.db
+*.db-journal
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary probes
+*_tmp.py
+.pytest_tmp*/
